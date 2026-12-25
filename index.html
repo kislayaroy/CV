@@ -1,0 +1,250 @@
+<!-- 
+ Project Specifications
+Create an HTML file named index.html.
+
+Use the <!DOCTYPE html> declaration at the beginning of the file to indicate that it's an HTML document.
+
+Create a head section that includes a title element with the text "My Resume".
+
+Inside the body section, write HTML code to create an online resume covering the following aspects:
+
+Summary or objective statement
+
+Education (list degrees, schools, and dates)
+
+Work experience (list job titles, employers, dates, and responsibilities)
+
+Skills (list relevant skills or areas of expertise)
+
+Awards, certifications, or other achievements (list any relevant awards, certifications, or other accomplishments)
+
+Use appropriate HTML tags to format the content of each section, such as h1 for section headings and ul or ol for lists.
+
+Use HTML tags to add a profile photo of yourself.
+
+Use relevant anchor tags to create a multi-page website, listing other aspects of your resume such as Hobbies and Contact details.
+
+Add a footer element with your name and any copyright information or other disclaimers. (Hint: use the MDN docs for things you don't know how to do: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+
+Save the index.html file and open it in a web browser to ensure that it displays correctly.
+
+Add your website to your GitHub to start building your portfolio.
+
+Publish your website using GitHub pages and share it here (in the Q&A) with other students.
+
+Comment and make suggestions to other students' projects.
+
+
+
+Example
+https://appbrewery.github.io/capstone-1-example
+
+
+
+Requirements
+In order to keep the project within scope (time, energy, resource), you can only use HTML to complete thing project. Even if you know CSS and JS (which we're assuming you don't yet), you are expected to only write the website using HTML.
+
+Imagine you are a professional developer working on this project. There will be things you don't know, things you want to do but haven't yet learnt how to. As a professional developer, you need to know the limits of your abilities and look up other things in Google, MDN docs, the internet.
+
+
+FAQs
+1. Can I use these Capstone projects in my job interviews?
+
+Yes! That's the point of these capstone projects. Unlike course projects, which have solution code and video walkthroughs, Capstone Projects are meant to be entirely your "own work". There are over a million students who have enrolled on this web development course worldwide. If you add a course project to your portfolio, it's very likely that your client will know it's from this course. The capstone projects on the other hand, have no solution code, no walk through, no design specs. It's it purely your creation So it can definitely be counted as your own work and be added to your portfolio.
+
+When I hire developers, I always ask for a portfolio. I consider what they have built by themselves to be far more important than which University they went to or if they have a computer science degree. Many of my friends who are CEOs in multi-nationals and startups agree.
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kislaya's Resume</title>
+</head>
+<body>
+    <h1>Kislaya Roy</h1>
+    <img src ="./assets/images/PassportSizePhoto.jpg" height = 200 alt = "Kislaya's photo"/>
+    <h2>Summary</h2>
+    <p>
+        Senior-focused Java Software Developer with 6+ years of experience developing, enhancing and supporting enterprise applications across
+        telecommunications, banking and logistics. Experienced in Java 8/11/17, Spring Boot, microservices, REST and SOAP APIs, Spring Security, Kafka
+        producer/consumer workflows, and relational and NoSQL databases. Hands-on experience writing unit tests with JUnit 5 and Mockito, applying
+        design patterns and SOLID principles, participating in code reviews, and debugging production issues. Additional experience with JavaScript and
+        React, AWS migration and data validation workflows, and Agile team delivery. Foundational knowledge of Java multithreading and concurrency
+    </p>
+    <hr />
+    <h2>Education</h2>
+    <ul>
+        <li>Bachelor of Engineering, Electronics and Instrumentation Engineering | Lakshmi Narain College of Technology (LNCT), Bhopal | 2016–2020</li>
+    </ul>
+    <hr />
+    <h2>Work Experience</h2>
+    <ul>
+        <li>
+            <h3>Software Developer | Amdocs | Pune, India</h3>
+            <p>August 2022 - Till now</p>
+            <ul>
+                <li>
+                    Develop and enhance backend capabilities across user login, subscription management, partner integrations, administration and OTP workflows;
+                    related work was associated with a reported 50% increase in user engagement and a 30% reduction in account-recovery requests.
+                </li>
+                <li>
+                    Build and maintain Java REST and SOAP APIs for client and partner integrations, supporting reliable data exchange; contributed to reported
+                    improvements of 30% in transaction throughput and 15% in error-rate reduction.
+                </li>
+                <li>
+                    Develop and optimize Spring Boot application components integrated with MySQL and MongoDB, contributing to a reported 45% improvement in
+                    application performance and a 30% reduction in database query response time.
+                </li>
+                <li>
+                    Implement and support Kafka producer/consumer workflows for event processing across partner and subscription lifecycle integrations; use
+                    Kibana logs to investigate event behavior and support issue triage.
+                </li>
+                <li>
+                    Apply Spring Security to backend application security and authentication/authorization flows, working with API security concepts including JWT
+                    and OAuth.
+                </li>
+                <li>
+                    Write and maintain unit tests using JUnit 5 and Mockito; participate in code reviews, production debugging and defect investigation to improve
+                    service quality and reliability.
+                </li>
+                <li>
+                    Validate merchant-level data during migration from a legacy Perl/PostgreSQL application to Java microservices on PostgreSQL, using AWS
+                    Database Migration Service (AWS DMS) and AWS Glue in phased migration activities.
+                </li>
+                <li>
+                    Collaborate with developers, QA and business stakeholders to clarify requirements, validate backend workflows and deliver changes in an Agile
+                    environment.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <ul>
+        <li>
+            <h3>Senior Analyst / Software Developer | Capgemini | Pune, India</h3>
+            <p>September 2020 - August 2022</p>
+            <ul>
+                <li>
+                    Enhanced and maintained an advance-shipping application used to manage booked shipments and shipment tracking; contributed to reported
+                    reductions of 40% in logistics costs and a 20% improvement in delivery accuracy.
+                </li>
+                <li>
+                    Collaborated with clients and business analysts to clarify requirements, document expected behavior and translate business needs into application
+                    changes, helping reduce scope changes by a reported 20% and improve client satisfaction by 10%.
+                </li>
+                <li>
+                    Implemented feature enhancements, investigated and resolved defects, and supported production application stability, contributing to a reported
+                    30% improvement in system stability and a 20% increase in user satisfaction.
+                </li>
+                <li>
+                    Worked with delivery stakeholders through iterative development and release activities, balancing functional requirements with application
+                    reliability.
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <hr />
+    <h2>Technical Skills</h2>
+    <ul>
+        <li><strong>Programming:</strong> Java 8/11/17, JavaScript</li>
+        <li><strong>Backend & Frameworks:</strong> Spring Boot, Spring Framework, Spring Security, Microservices, Hibernate, JPA, JDBC, REST APIs, SOAP</li>
+        <li><strong>Java & Design:</strong> OOP, Collections, Java Stream API, Exception Handling, SOLID Principles, Design Patterns, Multithreading</li>
+        <li><strong>API Security & Integration:</strong> JWT, OAuth, Single Sign-On (SSO), OTP Workflows, Partner Integrations</li>
+        <li><strong>Messaging & Observability:</strong> Apache Kafka (Producers, Consumers, Event Processing), Kibana</li>
+        <li><strong>Databases:</strong> PostgreSQL, MySQL, Oracle Database, MongoDB</li>
+        <li><strong>Cloud, DevOps & Build:</strong> AWS, AWS DMS, AWS Glue, Azure, Docker, Kubernetes, Jenkins CI/CD, Maven, Linux, Git, Bitbucket</li>
+        <li><strong>Testing:</strong> JUnit 5, Mockito, Unit Testing, API Testing, Robot Framework, Postman, SonarQube, Code Reviews, Production Debugging</li>
+        <li><strong>Frontend & AI:</strong> React, Spring AI, Llama</li>
+    </ul>
+
+    <hr />
+    <h2>Projects</h2>
+    <ul>
+        <li>
+            <h3>User Lifecycle Management (ULM), Partner Lifecycle Management (PLM) & Subscription Lifecycle Management (SLM)</h3>
+            <p>Java 17, Spring Boot, Microservices, REST APIs, Apache Kafka, MySQL, PostgreSQL, Docker</p>
+            <ul>
+                <li>
+                    Developed capabilities for a SaaS-based user lifecycle platform supporting user sign-up, login and Single Sign-On (SSO) across client accounts. The
+                    configurable solution supports customization for 10–15 clients and includes an administration interface for managing user activities.
+                </li>
+                <li>
+                    Developed microservices for partner and subscription lifecycle management in a telecommunications platform, supporting partner integrations, customer
+                    offer management and partner-specific configuration.
+                </li>
+                <li>
+                    Worked with Kafka producer/consumer event processing and lifecycle workflows to support integration behavior across partner and subscription services.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <ul>
+        <li>
+            <h3>SALOG – Shipping and Logistics Application</h3>
+            <p>Java 8, Java Swing, Oracle Database, Jenkins, Git, Bitbucket</p>
+            <ul>
+                <li>
+                     Implemented application enhancements and resolved production defects in a logistics solution used to view booked shipments and track deliveries
+                </li>
+                <li>
+                    Worked with the client to understand requirements, investigate reported issues and deliver targeted application changes.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <ul>
+        <li>
+            <h3>Wiki Talker – Generative AI Hackathon Project</h3>
+            <p>LLaMA, ChatGPT-4, ReactJS</p>
+            <ul>
+                <li>
+                    Developed a ReactJS chatbot that reads and summarizes project wiki pages in response to user queries, applying large-language-model capabilities to
+                    improve access to project knowledge.
+                </li>
+                <li>
+                    The project reported a 30% improvement in response accuracy and a 40% reduction in query-resolution time.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr />
+    <h2>Certifications & Leadership</h2>
+    <ul>
+        <li>
+            Microsoft Certified: Azure Fundamentals (AZ-900)
+        </li>
+        <li> Scrum Master – Current Project: Support team coordination, facilitate Agile ways of working, encourage collaboration and help the team address
+            delivery impediments.
+        </li>
+        <li>
+            Coursera certifications in Java and Python
+        </li>
+        <li>
+            Solved 100+ problems on LeetCode
+        </li>
+    </ul>
+    
+    <hr />
+    <h2>Others</h2>
+    <ul>
+        <li>
+            <a href = "./public/hobbies.html">My Hobbies</a>
+        </li>
+        <li>
+            <a href = "./public/contact.html">Contact me</a>
+        </li>
+    </ul>
+
+    <footer>
+    <p>© Kislaya Roy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
